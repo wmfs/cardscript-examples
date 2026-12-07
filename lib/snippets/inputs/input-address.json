@@ -2,8 +2,9 @@
   "type": "AdaptiveCard",
   "body": [
     {
-      "type": "AddressBlock",
-      "dataPath": "addressBlock"
+      "type": "Input.Address",
+      "id": "address",
+      "title": "Address"
     }
   ],
   "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",

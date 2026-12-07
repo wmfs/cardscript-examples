@@ -116,24 +116,6 @@
     },
     {
       "type": "Container",
-      "id": "addressBlock",
-      "title": "AddressBlock",
-      "items": [
-        {
-          "type": "TextBlock",
-          "text": "AddressBlock",
-          "size": "large",
-          "spacing": "large",
-          "separator": true
-        },
-        {
-          "type": "AddressBlock",
-          "dataPath": "addressBlock"
-        }
-      ]
-    },
-    {
-      "type": "Container",
       "id": "cardList",
       "title": "CardList",
       "items": [
@@ -312,7 +294,11 @@
         {
           "type": "Collapsible",
           "title": "Click me!",
-          "subtitle": ["multiple", "line", "subtitle"],
+          "subtitle": [
+            "multiple",
+            "line",
+            "subtitle"
+          ],
           "card": {
             "type": "AdaptiveCard",
             "body": [
@@ -773,26 +759,6 @@
     },
     {
       "type": "Container",
-      "id": "inputCurrency",
-      "title": "Input.Currency",
-      "items": [
-        {
-          "type": "TextBlock",
-          "text": "Input.Currency",
-          "size": "large",
-          "spacing": "large",
-          "separator": true
-        },
-        {
-          "id": "currency",
-          "type": "Input.Currency",
-          "placeholder": "Input.Currency",
-          "spacing": "medium"
-        }
-      ]
-    },
-    {
-      "type": "Container",
       "id": "inputDate",
       "title": "Input.Date",
       "items": [
@@ -912,7 +878,9 @@
           "title": "Only accepts .csv files",
           "type": "Input.FileUpload",
           "spacing": "medium",
-          "accept": [ ".csv" ]
+          "accept": [
+            ".csv"
+          ]
         },
         {
           "title": "Without auto-upload",
@@ -926,7 +894,11 @@
           "spacing": "medium",
           "additionalFields": {
             "hello": "world",
-            "colours": [ "red", "blue", "yellow" ]
+            "colours": [
+              "red",
+              "blue",
+              "yellow"
+            ]
           }
         },
         {
@@ -934,42 +906,6 @@
           "type": "Input.FileUpload",
           "spacing": "medium",
           "isMultiUpload": true
-        }
-      ]
-    },
-    {
-      "type": "Container",
-      "id": "inputGender",
-      "title": "Input.Gender",
-      "items": [
-        {
-          "type": "TextBlock",
-          "text": "Input.Gender",
-          "size": "large",
-          "spacing": "large",
-          "separator": true
-        },
-        {
-          "type": "TextBlock",
-          "text": "preferNotToSay: true, preferToSelfDescribe: true, includeTransgender: true",
-          "spacing": "medium"
-        },
-        {
-          "id": "inputGender",
-          "type": "Input.Gender",
-          "preferNotToSay": true,
-          "preferToSelfDescribe": true,
-          "includeTransgender": true
-        },
-        {
-          "type": "TextBlock",
-          "text": "term: sex",
-          "spacing": "medium"
-        },
-        {
-          "id": "inputGenderSex",
-          "type": "Input.Gender",
-          "term": "sex"
         }
       ]
     },
@@ -1350,41 +1286,21 @@
           "type": "Media",
           "poster": "https://adaptivecards.io/content/poster-video.png",
           "sources": [
-              {
-                  "mimeType": "video/mp4",
-                  "url": "https://adaptivecardsblob.blob.core.windows.net/assets/AdaptiveCardsOverviewVideo.mp4"
-              }
+            {
+              "mimeType": "video/mp4",
+              "url": "https://adaptivecardsblob.blob.core.windows.net/assets/AdaptiveCardsOverviewVideo.mp4"
+            }
           ]
         },
         {
           "type": "Media",
           "poster": "https://adaptivecards.io/content/poster-audio.jpg",
-          "sources": [{
-            "mimeType": "audio/mpeg",
-            "url": "https://adaptivecardsblob.blob.core.windows.net/assets/AdaptiveCardsOverviewVideo.mp3"
-          }]
-        }
-      ]
-    },
-    {
-      "type": "Container",
-      "id": "phaseBanner",
-      "title": "PhaseBanner",
-      "items": [
-        {
-          "type": "TextBlock",
-          "text": "PhaseBanner",
-          "size": "large",
-          "spacing": "large",
-          "separator": true
-        },
-        {
-          "type": "PhaseBanner",
-          "phase": "alpha"
-        },
-        {
-          "type": "PhaseBanner",
-          "phase": "beta"
+          "sources": [
+            {
+              "mimeType": "audio/mpeg",
+              "url": "https://adaptivecardsblob.blob.core.windows.net/assets/AdaptiveCardsOverviewVideo.mp3"
+            }
+          ]
         }
       ]
     },
@@ -1786,29 +1702,6 @@
     {
       "type": "Action.Cancel",
       "title": "Action.Cancel"
-    },
-    {
-      "type": "Action.Save",
-      "title": "Action.Save"
-    },
-    {
-      "type": "Action.ShowCard",
-      "title": "Action.ShowCard",
-      "card": {
-        "type": "AdaptiveCard",
-        "body": [
-          {
-            "type": "TextBlock",
-            "text": "What do you think?"
-          },
-          {
-            "id": "opinion",
-            "type": "Input.Text",
-            "spacing": "large",
-            "default": "Amazing!"
-          }
-        ]
-      }
     },
     {
       "type": "Action.PushCard",
