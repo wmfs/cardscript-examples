@@ -1,3 +1,28 @@
+## [1.24.0](https://github.com/wmfs/cardscript-examples/compare/v1.23.1...v1.24.0) (2026-12-10)
+
+### New Feature(s) :rocket:
+
+* remove examples for removed elements [sc-34967] ([#302](https://github.com/wmfs/cardscript-examples/issues/302)) ([1475489](https://github.com/wmfs/cardscript-examples/commit/1475489d6204a44c0ae184fefeddb6c4f54a523c))
+
+### Build system dependencies :hammer:
+
+* **deps-dev:** fix conventionalcommit versions [sc-34125] ([0a94a6b](https://github.com/wmfs/cardscript-examples/commit/0a94a6b0b9f55a0d745da8e75dc17b2571d76caf))
+* **deps-dev:** update dependency conventional-changelog-conventionalcommits to v10.4.0 ([#292](https://github.com/wmfs/cardscript-examples/issues/292)) ([71ac3ce](https://github.com/wmfs/cardscript-examples/commit/71ac3ce6b2683a6d3c2214ef4757e59b8fc2e638))
+* **deps-dev:** update dependency conventional-changelog-conventionalcommits to v10.4.1 ([#297](https://github.com/wmfs/cardscript-examples/issues/297)) ([c3f4db9](https://github.com/wmfs/cardscript-examples/commit/c3f4db91c933e88863eca417b2b6713cf9056f5e))
+* **deps-dev:** update dependency cz-conventional-changelog to v6 ([#303](https://github.com/wmfs/cardscript-examples/issues/303)) ([b6ffe12](https://github.com/wmfs/cardscript-examples/commit/b6ffe12b194a6d62e0cf5870d8971e29687b1607))
+* **deps-dev:** update dependency mocha to v12 ([#293](https://github.com/wmfs/cardscript-examples/issues/293)) ([080b36f](https://github.com/wmfs/cardscript-examples/commit/080b36f6a701425a4d07bbe6f75a3b5700ddeff6))
+* **deps-dev:** update dependency mocha to v12.0.1 ([#294](https://github.com/wmfs/cardscript-examples/issues/294)) ([02867d9](https://github.com/wmfs/cardscript-examples/commit/02867d9cf0b1995b66da619b4d313863273f8464))
+* **deps-dev:** update dependency mocha to v12.0.2 ([#295](https://github.com/wmfs/cardscript-examples/issues/295)) ([f8092a6](https://github.com/wmfs/cardscript-examples/commit/f8092a67858fe34ad73c7d6b1038c320e3acdc33))
+* **deps-dev:** update dependency mocha to v12.0.3 ([#296](https://github.com/wmfs/cardscript-examples/issues/296)) ([68e6342](https://github.com/wmfs/cardscript-examples/commit/68e634267879ef5ccd4427b728f0b6a79f6da595))
+* **deps-dev:** update dependency semantic-release to v26 ([#304](https://github.com/wmfs/cardscript-examples/issues/304)) ([165fd58](https://github.com/wmfs/cardscript-examples/commit/165fd58622b57d1e74fe2ee7e2655781123aa73a))
+
+### CICD Configuration Changes :construction_worker:
+
+* add tymly-ci commit check [sc-34622] ([6090954](https://github.com/wmfs/cardscript-examples/commit/6090954bb4e93757f22587d520859d4bff7d9cde))
+* use github-app-token orb for release token [sc-34101] ([#298](https://github.com/wmfs/cardscript-examples/issues/298)) ([a901321](https://github.com/wmfs/cardscript-examples/commit/a9013210d4d9ba7ca067255e8753f4e104876c19))
+* use shared renovate preset [sc-34117] ([#299](https://github.com/wmfs/cardscript-examples/issues/299)) ([bbe2719](https://github.com/wmfs/cardscript-examples/commit/bbe271995add3f8d781146435b8cbed54c956836))
+* use wmfs/tymly-ci@1 [sc-34622] ([#301](https://github.com/wmfs/cardscript-examples/issues/301)) ([1542f8c](https://github.com/wmfs/cardscript-examples/commit/1542f8c2cd5577a5e5888d02ef29d9b1924315e7))
+
 ## [1.23.1](https://github.com/wmfs/cardscript-examples/compare/v1.23.0...v1.23.1) (2026-08-14)
 
 ## [1.23.0](https://github.com/wmfs/cardscript-examples/compare/v1.22.0...v1.23.0) (2025-10-21)
