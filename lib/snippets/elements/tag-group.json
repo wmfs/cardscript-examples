@@ -4,8 +4,8 @@
     {
       "type": "TagGroup",
       "tags": [
-        { "text": "Open", "colour": "ok" },
-        { "text": "Overdue", "colour": "danger", "icon": "warning" }
+        { "text": "Open", "color": "ok" },
+        { "text": "Overdue", "color": "danger", "icon": "warning" }
       ]
     }
   ],

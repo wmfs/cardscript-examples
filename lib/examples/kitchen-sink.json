@@ -211,13 +211,13 @@
         {
           "type": "TagGroup",
           "tags": [
-            { "text": "brand", "colour": "brand" },
-            { "text": "ok", "colour": "ok" },
-            { "text": "warn", "colour": "warn" },
-            { "text": "danger", "colour": "danger" },
-            { "text": "info", "colour": "info" },
-            { "text": "live", "colour": "live" },
-            { "text": "grey", "colour": "grey" }
+            { "text": "brand", "color": "brand" },
+            { "text": "ok", "color": "ok" },
+            { "text": "warn", "color": "warn" },
+            { "text": "danger", "color": "danger" },
+            { "text": "info", "color": "info" },
+            { "text": "live", "color": "live" },
+            { "text": "grey", "color": "grey" }
           ]
         },
         {

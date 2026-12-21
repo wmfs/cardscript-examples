@@ -4,7 +4,7 @@
     {
       "type": "Tag",
       "text": "This is a tag",
-      "colour": "ok"
+      "color": "ok"
     }
   ],
   "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
