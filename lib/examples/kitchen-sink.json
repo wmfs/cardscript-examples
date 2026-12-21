@@ -288,8 +288,12 @@
         {
           "type": "Collapsible",
           "title": "Click me!",
-          "badge": "With a badge",
-          "badgeColor": "attention",
+          "badge": [
+            {
+              "text": "With a badge",
+              "color": "danger"
+            }
+          ],
           "card": {
             "type": "AdaptiveCard",
             "body": [
