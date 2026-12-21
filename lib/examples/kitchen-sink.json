@@ -1151,11 +1151,11 @@
             "badge": [
               {
                 "text": "With a badge",
-                "colour": "attention"
+                "color": "attention"
               },
               {
                 "text": "With a second badge",
-                "colour": "accent"
+                "color": "accent"
               }
             ]
           }
@@ -1223,8 +1223,12 @@
               "Age: {{item.age}}",
               "{{formatDate(new Date(), 'DD/MM/YY HH:mm:ss')}}"
             ],
-            "badge": "With a badge",
-            "badgeColor": "attention"
+            "badge": [
+              {
+                "text": "With a badge",
+                "color": "attention"
+              }
+            ]
           }
         }
       ]
