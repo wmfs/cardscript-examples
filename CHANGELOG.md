@@ -1,3 +1,13 @@
+## [1.25.0](https://github.com/wmfs/cardscript-examples/compare/v1.24.0...v1.25.0) (2026-12-21)
+
+### New Feature(s) :rocket:
+
+* [sc-34765] Chip → Tag and TagGroup, and Icon size and altText ([#306](https://github.com/wmfs/cardscript-examples/issues/306)) ([38802e4](https://github.com/wmfs/cardscript-examples/commit/38802e44def1ae4eb8577f5509ca2f76b60d5fba))
+
+### Build system dependencies :hammer:
+
+* **deps-dev:** update devdependencies (non-major) ([#305](https://github.com/wmfs/cardscript-examples/issues/305)) ([b78999c](https://github.com/wmfs/cardscript-examples/commit/b78999c12beae01b32d6166a758fbfc4fd169afd))
+
 ## [1.24.0](https://github.com/wmfs/cardscript-examples/compare/v1.23.1...v1.24.0) (2026-12-10)
 
 ### New Feature(s) :rocket:
