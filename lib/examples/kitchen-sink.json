@@ -839,26 +839,6 @@
     },
     {
       "type": "Container",
-      "id": "inputEmail",
-      "title": "Input.Email",
-      "items": [
-        {
-          "type": "TextBlock",
-          "text": "Input.Email",
-          "size": "large",
-          "spacing": "large",
-          "separator": true
-        },
-        {
-          "id": "email",
-          "type": "Input.Email",
-          "placeholder": "Input.Email",
-          "spacing": "medium"
-        }
-      ]
-    },
-    {
-      "type": "Container",
       "id": "inputFileUpload",
       "title": "Input.FileUpload",
       "items": [
@@ -906,26 +886,6 @@
           "type": "Input.FileUpload",
           "spacing": "medium",
           "isMultiUpload": true
-        }
-      ]
-    },
-    {
-      "type": "Container",
-      "id": "inputName",
-      "title": "Input.Name",
-      "items": [
-        {
-          "type": "TextBlock",
-          "text": "Input.Name",
-          "size": "large",
-          "spacing": "large",
-          "separator": true
-        },
-        {
-          "id": "name",
-          "type": "Input.Name",
-          "placeholder": "Input.Name",
-          "spacing": "medium"
         }
       ]
     },
@@ -1015,26 +975,6 @@
     },
     {
       "type": "Container",
-      "id": "inputTelephoneNumber",
-      "title": "Input.TelephoneNumber",
-      "items": [
-        {
-          "type": "TextBlock",
-          "text": "Input.TelephoneNumber",
-          "size": "large",
-          "spacing": "large",
-          "separator": true
-        },
-        {
-          "id": "inputTelephoneNumber",
-          "type": "Input.TelephoneNumber",
-          "placeholder": "Input.TelephoneNumber",
-          "spacing": "medium"
-        }
-      ]
-    },
-    {
-      "type": "Container",
       "id": "inputText",
       "title": "Input.Text",
       "items": [
@@ -1057,7 +997,30 @@
           "placeholder": "Input.Text",
           "spacing": "medium",
           "isMultiline": true,
-          "value": "isMultiline: true"
+          "value": "isMultiline: true",
+          "maxLength": 200
+        },
+        {
+          "id": "name",
+          "type": "Input.Text",
+          "title": "Your name",
+          "autocomplete": "name",
+          "spacing": "medium"
+        },
+        {
+          "id": "inputTelephoneNumber",
+          "type": "Input.Text",
+          "style": "tel",
+          "title": "Phone number",
+          "width": "20",
+          "spacing": "medium"
+        },
+        {
+          "id": "email",
+          "type": "Input.Text",
+          "style": "email",
+          "title": "Email address",
+          "spacing": "medium"
         },
         {
           "id": "textEditor",

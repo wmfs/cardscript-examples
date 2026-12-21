@@ -13,7 +13,7 @@
           "wash": "black"
         },
         {
-          "type": "Input.Name",
+          "type": "Input.Text",
           "title": "Name",
           "id": "name",
           "spacing": "large",
