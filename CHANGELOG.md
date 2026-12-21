@@ -1,3 +1,13 @@
+## [1.26.0](https://github.com/wmfs/cardscript-examples/compare/v1.25.0...v1.26.0) (2026-12-21)
+
+### New Feature(s) :rocket:
+
+* [sc-35436] Tag: Table flag and Collapsible badge use the Tag builder ([#309](https://github.com/wmfs/cardscript-examples/issues/309)) ([3042e97](https://github.com/wmfs/cardscript-examples/commit/3042e97e693d80003a107340028a42e408c9e650))
+
+### Code Refactor :recycle:
+
+* [sc-35116] badges as lists of tags ([#308](https://github.com/wmfs/cardscript-examples/issues/308)) ([0758f3b](https://github.com/wmfs/cardscript-examples/commit/0758f3b8ac759a5be7026cdfcb9d3de298e4de47))
+
 ## [1.25.0](https://github.com/wmfs/cardscript-examples/compare/v1.24.0...v1.25.0) (2026-12-21)
 
 ### New Feature(s) :rocket:
