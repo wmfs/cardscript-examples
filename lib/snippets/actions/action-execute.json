@@ -1,0 +1,57 @@
+{
+  "type": "AdaptiveCard",
+  "body": [
+    {
+      "id": "name",
+      "type": "Input.Text",
+      "title": "Name"
+    },
+    {
+      "type": "ActionSet",
+      "actionStyle": "buttons",
+      "horizontalAlignment": "right",
+      "actions": [
+        {
+          "type": "Action.Execute",
+          "id": "people",
+          "title": "Search",
+          "stateMachineName": "tymly_searchPeople_1_0",
+          "input": {
+            "name": "$.name"
+          },
+          "ctxPaths": {
+            "results": "rows",
+            "totalHits": "count"
+          },
+          "resultsPerPage": 10,
+          "showClear": true
+        }
+      ]
+    },
+    {
+      "id": "peopleList",
+      "type": "List",
+      "lookup": "people",
+      "selectionType": "single",
+      "templates": {
+        "label": "{{ item.name }}"
+      }
+    },
+    {
+      "type": "Pagination",
+      "lookup": "people"
+    }
+  ],
+  "actions": [
+    {
+      "type": "Action.Execute",
+      "title": "Refresh",
+      "stateMachineName": "tymly_refreshSummary_1_0",
+      "input": {
+        "id": "$.id"
+      }
+    }
+  ],
+  "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+  "version": "1.0"
+}
