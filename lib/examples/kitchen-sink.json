@@ -288,8 +288,12 @@
         {
           "type": "Collapsible",
           "title": "Click me!",
-          "badge": "With a badge",
-          "badgeColor": "attention",
+          "tags": [
+            {
+              "text": "With a badge",
+              "color": "danger"
+            }
+          ],
           "card": {
             "type": "AdaptiveCard",
             "body": [
@@ -1101,7 +1105,7 @@
               "Age: {{item.age}}",
               "{{formatDate(new Date(), 'DD/MM/YY HH:mm:ss')}}"
             ],
-            "badge": [
+            "tags": [
               {
                 "text": "With a badge",
                 "color": "attention"
@@ -1176,7 +1180,7 @@
               "Age: {{item.age}}",
               "{{formatDate(new Date(), 'DD/MM/YY HH:mm:ss')}}"
             ],
-            "badge": [
+            "tags": [
               {
                 "text": "With a badge",
                 "color": "attention"
