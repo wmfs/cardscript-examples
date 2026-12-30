@@ -1,3 +1,9 @@
+## [1.29.0](https://github.com/wmfs/cardscript-examples/compare/v1.28.0...v1.29.0) (2026-12-30)
+
+### New Feature(s) :rocket:
+
+* [sc-34883] Input.Text style (tel, email), autocomplete and character count; merge Input.Email, TelephoneNumber and Name ([#307](https://github.com/wmfs/cardscript-examples/issues/307)) ([5ae1375](https://github.com/wmfs/cardscript-examples/commit/5ae1375896cc1c1636798b746eca6a0a395adc61))
+
 ## [1.28.0](https://github.com/wmfs/cardscript-examples/compare/v1.27.0...v1.28.0) (2026-12-30)
 
 ### New Feature(s) :rocket:
