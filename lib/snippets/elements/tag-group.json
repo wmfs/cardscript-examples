@@ -1,0 +1,14 @@
+{
+  "type": "AdaptiveCard",
+  "body": [
+    {
+      "type": "TagGroup",
+      "tags": [
+        { "text": "Open", "color": "ok" },
+        { "text": "Overdue", "color": "danger", "icon": "warning" }
+      ]
+    }
+  ],
+  "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+  "version": "1.0"
+}

@@ -2,9 +2,9 @@
   "type": "AdaptiveCard",
   "body": [
     {
-      "type": "Chip",
-      "text": "This is a chip!",
-      "spacing": "small"
+      "type": "Tag",
+      "text": "This is a tag",
+      "color": "ok"
     }
   ],
   "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",

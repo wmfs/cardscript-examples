@@ -1,3 +1,39 @@
+## [1.28.0](https://github.com/wmfs/cardscript-examples/compare/v1.27.0...v1.28.0) (2026-12-30)
+
+### New Feature(s) :rocket:
+
+* [sc-34906] Add choice hints, None of these and follow-ups to the ChoiceSet snippet ([#312](https://github.com/wmfs/cardscript-examples/issues/312)) ([6ef2f88](https://github.com/wmfs/cardscript-examples/commit/6ef2f88510761d34755de5a0a04074e0979eef7c))
+
+### Build system dependencies :hammer:
+
+* **deps-dev:** update dependency semantic-release to v26.0.3 ([#311](https://github.com/wmfs/cardscript-examples/issues/311)) ([f2e613b](https://github.com/wmfs/cardscript-examples/commit/f2e613be3bd12fdb55ecc14af66418da53006477))
+
+## [1.27.0](https://github.com/wmfs/cardscript-examples/compare/v1.26.0...v1.27.0) (2026-12-22)
+
+### New Feature(s) :rocket:
+
+* [sc-35263] Retire Input.ApiLookup: move cards to independent inputs and Action.ApiLookup ([#310](https://github.com/wmfs/cardscript-examples/issues/310)) ([2b2f746](https://github.com/wmfs/cardscript-examples/commit/2b2f746e29759767d3f1e4795deffdbfed24794b))
+
+## [1.26.0](https://github.com/wmfs/cardscript-examples/compare/v1.25.0...v1.26.0) (2026-12-21)
+
+### New Feature(s) :rocket:
+
+* [sc-35436] Tag: Table flag and Collapsible badge use the Tag builder ([#309](https://github.com/wmfs/cardscript-examples/issues/309)) ([3042e97](https://github.com/wmfs/cardscript-examples/commit/3042e97e693d80003a107340028a42e408c9e650))
+
+### Code Refactor :recycle:
+
+* [sc-35116] badges as lists of tags ([#308](https://github.com/wmfs/cardscript-examples/issues/308)) ([0758f3b](https://github.com/wmfs/cardscript-examples/commit/0758f3b8ac759a5be7026cdfcb9d3de298e4de47))
+
+## [1.25.0](https://github.com/wmfs/cardscript-examples/compare/v1.24.0...v1.25.0) (2026-12-21)
+
+### New Feature(s) :rocket:
+
+* [sc-34765] Chip → Tag and TagGroup, and Icon size and altText ([#306](https://github.com/wmfs/cardscript-examples/issues/306)) ([38802e4](https://github.com/wmfs/cardscript-examples/commit/38802e44def1ae4eb8577f5509ca2f76b60d5fba))
+
+### Build system dependencies :hammer:
+
+* **deps-dev:** update devdependencies (non-major) ([#305](https://github.com/wmfs/cardscript-examples/issues/305)) ([b78999c](https://github.com/wmfs/cardscript-examples/commit/b78999c12beae01b32d6166a758fbfc4fd169afd))
+
 ## [1.24.0](https://github.com/wmfs/cardscript-examples/compare/v1.23.1...v1.24.0) (2026-12-10)
 
 ### New Feature(s) :rocket:

@@ -193,59 +193,35 @@
     },
     {
       "type": "Container",
-      "id": "chip",
-      "title": "Chip",
+      "id": "tag",
+      "title": "Tag",
       "items": [
         {
           "type": "TextBlock",
-          "text": "Chip",
+          "text": "Tag",
           "size": "large",
           "spacing": "large",
           "separator": true
         },
         {
-          "type": "Chip",
-          "text": "This is a chip!",
+          "type": "Tag",
+          "text": "This is a tag",
           "spacing": "small"
         },
         {
-          "type": "Chip",
-          "color": "accent",
-          "text": "accent",
-          "spacing": "small"
+          "type": "TagGroup",
+          "tags": [
+            { "text": "brand", "color": "brand" },
+            { "text": "ok", "color": "ok" },
+            { "text": "warn", "color": "warn" },
+            { "text": "danger", "color": "danger" },
+            { "text": "info", "color": "info" },
+            { "text": "live", "color": "live" },
+            { "text": "grey", "color": "grey" }
+          ]
         },
         {
-          "type": "Chip",
-          "color": "good",
-          "text": "good",
-          "spacing": "small"
-        },
-        {
-          "type": "Chip",
-          "color": "warning",
-          "text": "warning",
-          "spacing": "small"
-        },
-        {
-          "type": "Chip",
-          "color": "attention",
-          "text": "attention",
-          "spacing": "small"
-        },
-        {
-          "type": "Chip",
-          "color": "light",
-          "text": "light",
-          "spacing": "small"
-        },
-        {
-          "type": "Chip",
-          "color": "dark",
-          "text": "dark",
-          "spacing": "small"
-        },
-        {
-          "type": "Chip",
+          "type": "Tag",
           "icon": "person",
           "text": "icon: person",
           "spacing": "small"
@@ -312,8 +288,12 @@
         {
           "type": "Collapsible",
           "title": "Click me!",
-          "badge": "With a badge",
-          "badgeColor": "attention",
+          "tags": [
+            {
+              "text": "With a badge",
+              "color": "danger"
+            }
+          ],
           "card": {
             "type": "AdaptiveCard",
             "body": [
@@ -593,53 +573,6 @@
         {
           "id": "inputAddress",
           "type": "Input.Address"
-        }
-      ]
-    },
-    {
-      "type": "Container",
-      "id": "inputApiLookup",
-      "title": "Input.ApiLookup",
-      "items": [
-        {
-          "type": "TextBlock",
-          "text": "Input.ApiLookup",
-          "size": "large",
-          "spacing": "large",
-          "separator": true
-        },
-        {
-          "id": "inputApiLookup",
-          "type": "Input.ApiLookup",
-          "selectionType": "none",
-          "endpoint": {
-            "name": "tymly_search_1_0"
-          },
-          "parametersCard": {
-            "type": "AdaptiveCard",
-            "version": "1.0",
-            "body": [
-              {
-                "id": "searchQuery",
-                "type": "Input.Text"
-              },
-              {
-                "id": "sortBy",
-                "type": "Input.ChoiceSet",
-                "value": "MOST_RECENT",
-                "choices": [
-                  {
-                    "value": "MOST_RECENT",
-                    "title": "Most recent"
-                  },
-                  {
-                    "value": "LEAST_RECENT",
-                    "title": "Least recent"
-                  }
-                ]
-              }
-            ]
-          }
         }
       ]
     },
@@ -1135,14 +1068,14 @@
               "Age: {{item.age}}",
               "{{formatDate(new Date(), 'DD/MM/YY HH:mm:ss')}}"
             ],
-            "badge": [
+            "tags": [
               {
                 "text": "With a badge",
-                "colour": "attention"
+                "color": "attention"
               },
               {
                 "text": "With a second badge",
-                "colour": "accent"
+                "color": "accent"
               }
             ]
           }
@@ -1210,8 +1143,12 @@
               "Age: {{item.age}}",
               "{{formatDate(new Date(), 'DD/MM/YY HH:mm:ss')}}"
             ],
-            "badge": "With a badge",
-            "badgeColor": "attention"
+            "tags": [
+              {
+                "text": "With a badge",
+                "color": "attention"
+              }
+            ]
           }
         }
       ]
