@@ -21,6 +21,55 @@
         }
       ],
       "style": "expanded"
+    },
+    {
+      "type": "Input.ChoiceSet",
+      "id": "contactBy",
+      "title": "How should we contact you?",
+      "subtitle": "Choose one",
+      "style": "expanded",
+      "choices": [
+        {
+          "title": "Email",
+          "value": "EMAIL",
+          "subtitle": "We reply within 2 working days"
+        },
+        {
+          "title": "Phone",
+          "value": "PHONE"
+        },
+        {
+          "title": "Do not contact me",
+          "value": "NONE",
+          "divider": "or"
+        }
+      ]
+    },
+    {
+      "type": "Input.Text",
+      "id": "contactPhone",
+      "title": "Phone number",
+      "showUnder": {
+        "id": "contactBy",
+        "value": "PHONE"
+      }
+    },
+    {
+      "type": "Input.ChoiceSet",
+      "id": "alarms",
+      "title": "Which alarms are fitted?",
+      "isMultiSelect": true,
+      "noneOption": true,
+      "choices": [
+        {
+          "title": "Smoke alarm",
+          "value": "SMOKE"
+        },
+        {
+          "title": "Heat alarm",
+          "value": "HEAT"
+        }
+      ]
     }
   ],
   "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
