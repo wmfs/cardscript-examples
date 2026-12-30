@@ -21,6 +21,64 @@
         },
         {
           "type": "TextBlock",
+          "text": "Character count",
+          "size": "large",
+          "spacing": "large",
+          "separator": true
+        },
+        {
+          "id": "textCharacterCount",
+          "type": "Input.Text",
+          "title": "Describe the problem",
+          "isMultiline": true,
+          "maxLength": 200,
+          "spacing": "medium"
+        },
+        {
+          "type": "TextBlock",
+          "text": "Telephone number",
+          "size": "large",
+          "spacing": "large",
+          "separator": true
+        },
+        {
+          "id": "phone",
+          "type": "Input.Text",
+          "style": "tel",
+          "title": "Phone number",
+          "width": "20",
+          "spacing": "medium"
+        },
+        {
+          "type": "TextBlock",
+          "text": "Email address",
+          "size": "large",
+          "spacing": "large",
+          "separator": true
+        },
+        {
+          "id": "email",
+          "type": "Input.Text",
+          "style": "email",
+          "title": "Email address",
+          "spacing": "medium"
+        },
+        {
+          "type": "TextBlock",
+          "text": "Name the browser can fill in",
+          "size": "large",
+          "spacing": "large",
+          "separator": true
+        },
+        {
+          "id": "name",
+          "type": "Input.Text",
+          "title": "Your full name",
+          "autocomplete": "name",
+          "spacing": "medium"
+        },
+        {
+          "type": "TextBlock",
           "text": "Full Input.Text Editor",
           "size": "large",
           "spacing": "large",
