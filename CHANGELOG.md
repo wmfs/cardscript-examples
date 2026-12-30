@@ -1,3 +1,13 @@
+## [1.28.0](https://github.com/wmfs/cardscript-examples/compare/v1.27.0...v1.28.0) (2026-12-30)
+
+### New Feature(s) :rocket:
+
+* [sc-34906] Add choice hints, None of these and follow-ups to the ChoiceSet snippet ([#312](https://github.com/wmfs/cardscript-examples/issues/312)) ([6ef2f88](https://github.com/wmfs/cardscript-examples/commit/6ef2f88510761d34755de5a0a04074e0979eef7c))
+
+### Build system dependencies :hammer:
+
+* **deps-dev:** update dependency semantic-release to v26.0.3 ([#311](https://github.com/wmfs/cardscript-examples/issues/311)) ([f2e613b](https://github.com/wmfs/cardscript-examples/commit/f2e613be3bd12fdb55ecc14af66418da53006477))
+
 ## [1.27.0](https://github.com/wmfs/cardscript-examples/compare/v1.26.0...v1.27.0) (2026-12-22)
 
 ### New Feature(s) :rocket:
